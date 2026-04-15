@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="budget_tracker.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="main-con">
+    <div action="">
+        <h2 class="main_h">Expanse Tracker</h2>
+        <h3>YOUR BALANCE</h3>
+        <P id="total">000.00</P>
+<div class="balance" id="">
+    <div class="income">
+        <h4>income</h4>
+        <p id="income" class="money plus">+0.00</p>
+    </div>
+    <div class="expance" id="Expanse">
+        <h4>expanse</h4>
+        <p id="expanse" class="money mins">-0.00</p>
+    </div>
+</div>
+
+<h2>History</h2>
+<div class="history">
+    
+    <ul id="list" class="list">
+
+    </ul>
+</div>  
+<h2>Add now transction</h2>
+<hr>
+
+
+<div class="text-massage">
+<label>Text</label><br>
+<input type="text" id="text" placeholder="Enter text..." required>
+</div>
+<div class="text-amount">
+<label >Amount</label><br>
+<p>(negative-expance, positive-income)</p>
+<input type="text" id="amount" placeholder="Enter Amount..." required>
+</div>
+
+<button type="btn"  onclick="budget()">Add transaction</button>
+</div>
+</div>
+</body>
+<script src="budget_tracker.js"></script>
+</html>

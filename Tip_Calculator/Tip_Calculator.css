@@ -1,0 +1,21 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+ 
+label{
+    font-family: sans-serif;
+    
+}
+input{
+    font-family: sans-serif;
+    width: 250px;
+    height: 25px; 
+}
+button{
+color: white;
+background: blue;
+font-size: 20px; 
+width: 350px;
+margin-top: 15px;
+}
